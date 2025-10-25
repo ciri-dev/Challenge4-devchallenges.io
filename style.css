@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Poppins, Tahoma, Geneva, Verdana, sans-serif;
+    color: #000;
+    background-color: #F8FAFC;
+}
+
+header {
+    text-align: center;
+    padding: 40px 40px 0 40px;
+}
+
+header h1 {
+    margin: 21px 0;
+    font-size: 2.25rem;
+    font-weight: 600; 
+}
+
+header p {
+    margin: 20px 0;
+}
+
+span {
+    color: #D9D9D9;
+}
+
+section {
+    padding: 40px 40px 80px 40px;
+    width: 100%;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 640px;
+    margin-bottom: 60px;
+}
+
+img {
+    border-radius: 15px;
+}
+.sub-heading {
+    padding: 20px 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.container__items p {
+    color: #4D5562;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+
+@media (min-width: 700px) {
+    header {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+    .container {
+        margin: 0 auto 60px auto;
+        flex-direction: row;
+        max-width: 900px;
+    }
+
+    .container__items {
+        padding: 40px 0 0 80px;
+    }
+
+   
+}
